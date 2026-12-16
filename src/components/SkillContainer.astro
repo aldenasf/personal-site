@@ -1,10 +1,10 @@
 ---
 interface Props {
-    text: string;
-    /**
-     * Optional tooltip
-     */
-    title?: string;
+	text: string;
+	/**
+	 * Optional tooltip
+	 */
+	title?: string;
 }
 
 const { text, title } = Astro.props;
@@ -15,11 +15,11 @@ const { text, title } = Astro.props;
         {title}
         class="mb-1 flex w-full flex-row items-center justify-center rounded-md border-2 border-neutral-800 bg-neutral-900 px-3 py-5 lg:mr-2 lg:mb-0 lg:max-w-40"
     >
-        <p class="text-lg font-medium" class:list={[{ underline: title !== undefined }]}>
+        <p class="text-lg font-medium text-wrap text-center" class:list={[{ underline: title !== undefined }]}>
             {text}
         </p>
     </div>
-    <div class="flex w-full flex-row flex-wrap gap-2 rounded-md bg-neutral-800 p-3">
+    <div class="flex w-full flex-row flex-wrap gap-2 rounded-md bg-neutral-800 p-3 items-center">
         <slot />
     </div>
 </div>
