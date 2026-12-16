@@ -1,4 +1,5 @@
 ---
+
 layout: ../layouts/MarkdownLayout.astro
 page: "about"
 title: "About Me"
@@ -51,10 +52,15 @@ under the hood and learn how to manipulate code at a deeper level.
 
 ### Music
 
-Music is a big part of my daily life. I don’t really stick to a specific artist
-or genre, and my interests tend to change from time to time. Sometimes I'll get
-into Vocaloid and listen to nothing else for weeks, or I’ll discover a single
-new song and keep it on repeat for an entire week straight.
+Music is a big part of my daily life. While I don’t really stick to a specific
+artist or genre, and my interests tend to change from time to time, here are the
+genres I listen to most
+
+- Hyperpop, Glitch, Breakcore, and Speedcore
+- J-Pop, Vocaloid, Anime OSTs, and J-Rock
+- Phonk (including Drift Phonk and Brazillian Phonk)
+- Lo-Fi and Synthwave
+- _some_ Indonesian remixes including Classic Breakbeat,
 
 ### Gaming
 
