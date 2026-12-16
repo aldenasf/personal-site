@@ -112,65 +112,103 @@ import { Icon } from "astro-icon/components";
         </section>
         <h2 class="mr-6 py-6 text-2xl font-semibold">Tech Stack</h2>
         <section class="flex flex-col">
-            <SkillContainer text="Backend">
+            <SkillContainer text="Languages">
                 <SkillCard
-                    text="Node.js"
-                    icon="https://nodejs.org/static/logos/jsIconGreen.svg"
-                    url="https://nodejs.org/"
+                    text="JavaScript"
+                    icon="https://svgl.app/library/javascript.svg"
+                    url="https://en.wikipedia.org/wiki/JavaScript"
                 />
                 <SkillCard
                     text="TypeScript"
-                    icon="https://upload.wikimedia.org/wikipedia/commons/f/f5/Typescript.svg"
+                    icon="https://svgl.app/library/typescript.svg"
                     url="https://www.typescriptlang.org/"
                 />
                 <SkillCard
                     text="Python"
-                    icon="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg"
+                    icon="https://svgl.app/library/python.svg"
                     url="https://python.org/"
+                />
+            </SkillContainer>
+            <SkillContainer text="Backend">
+                <SkillCard
+                    text="Node.js"
+                    icon="https://svgl.app/library/nodejs.svg"
+                    url="https://nodejs.org/"
+                />
+                <SkillCard
+                    text="Bun"
+                    icon="https://svgl.app/library/bun.svg"
+                    url="https://bun.com/"
+                />
+                <SkillCard
+                    text="Express.js"
+                    icon="https://svgl.app/library/expressjs_dark.svg"
+                    url="https://expressjs.com/"
+                />
+                <SkillCard
+                    text="ElysiaJS"
+                    icon="https://svgl.app/library/elysiajs.svg"
+                    url="https://elysiajs.com/"
                 />
                 <SkillCard
                     text="Discord.js"
-                    icon="https://avatars.githubusercontent.com/u/26492485?s=200&v=4"
+                    icon="https://svgl.app/library/djs.svg"
                     url="https://discord.js.org/"
+                />
+            </SkillContainer>
+            <SkillContainer text="DB & ORM">
+                <SkillCard
+                    text="PostgreSQL"
+                    icon="https://svgl.app/library/postgresql.svg"
+                    url="https://www.postgresql.org/"
+                />
+                <SkillCard
+                    text="Knex.js"
+                    icon="https://knexjs.org/knex-logo.svg"
+                    url="https://knexjs.org/"
                 />
             </SkillContainer>
             <SkillContainer text="Frontend">
                 <SkillCard
-                    text="HTML"
-                    icon="https://www.w3.org/html/logo/downloads/HTML5_Badge.svg"
-                    url="https://en.wikipedia.org/wiki/HTML"
-                />
-                <SkillCard
-                    text="CSS"
-                    icon="https://upload.wikimedia.org/wikipedia/commons/a/ab/Official_CSS_Logo.svg"
-                    url="https://en.wikipedia.org/wiki/CSS"
-                />
-                <SkillCard
-                    text="JavaScript"
-                    icon="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
-                    url="https://en.wikipedia.org/wiki/JavaScript"
-                />
-                <SkillCard
                     text="Astro"
-                    icon="https://astro.build/assets/press/astro-icon-light-gradient.svg"
+                    icon="https://svgl.app/library/astro-icon-dark.svg"
                     url="https://astro.build/"
                 />
                 <SkillCard
                     text="Tailwind CSS"
-                    icon="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg"
+                    icon="https://svgl.app/library/tailwindcss.svg"
                     url="https://tailwindcss.com/"
                 />
             </SkillContainer>
             <SkillContainer text="Tools">
                 <SkillCard
                     text="pnpm"
-                    icon="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBtZWV0IiB2aWV3Qm94PSI3Ni41ODk4NzI0NDg5Nzk1OCA0NCAxNjQuMDA3NzU1MTAyMDQwNjggMTY0IiB3aWR0aD0iMTYwLjAxIiBoZWlnaHQ9IjE2MCI+PGRlZnM+PHBhdGggZD0iTTIzNy42IDk1TDE4Ny42IDk1TDE4Ny42IDQ1TDIzNy42IDQ1TDIzNy42IDk1WiIgaWQ9ImI0NXZkVEQ4aHMiPjwvcGF0aD48cGF0aCBkPSJNMTgyLjU5IDk1TDEzMi41OSA5NUwxMzIuNTkgNDVMMTgyLjU5IDQ1TDE4Mi41OSA5NVoiIGlkPSJhNDBXdHhJbDhkIj48L3BhdGg+PHBhdGggZD0iTTEyNy41OSA5NUw3Ny41OSA5NUw3Ny41OSA0NUwxMjcuNTkgNDVMMTI3LjU5IDk1WiIgaWQ9ImgyQ045QUVFcGUiPjwvcGF0aD48cGF0aCBkPSJNMjM3LjYgMTUwTDE4Ny42IDE1MEwxODcuNiAxMDBMMjM3LjYgMTAwTDIzNy42IDE1MFoiIGlkPSJkcXY1MTMzRzgiPjwvcGF0aD48cGF0aCBkPSJNMTgyLjU5IDE1MEwxMzIuNTkgMTUwTDEzMi41OSAxMDBMMTgyLjU5IDEwMEwxODIuNTkgMTUwWiIgaWQ9ImIxTHY3OXlwdm0iPjwvcGF0aD48cGF0aCBkPSJNMTgyLjU5IDIwNUwxMzIuNTkgMjA1TDEzMi41OSAxNTVMMTgyLjU5IDE1NUwxODIuNTkgMjA1WiIgaWQ9Imh5MUlaV3dMWCI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzcuNiAyMDVMMTg3LjYgMjA1TDE4Ny42IDE1NUwyMzcuNiAxNTVMMjM3LjYgMjA1WiIgaWQ9ImFrUWZqeFFlcyI+PC9wYXRoPjxwYXRoIGQ9Ik0xMjcuNTkgMjA1TDc3LjU5IDIwNUw3Ny41OSAxNTVMMTI3LjU5IDE1NUwxMjcuNTkgMjA1WiIgaWQ9ImJkU3J3RTVwayI+PC9wYXRoPjwvZGVmcz48Zz48Zz48dXNlIHhsaW5rOmhyZWY9IiNiNDV2ZFREOGhzIiBvcGFjaXR5PSIxIiBmaWxsPSIjZjlhZDAwIiBmaWxsLW9wYWNpdHk9IjEiPjwvdXNlPjwvZz48Zz48dXNlIHhsaW5rOmhyZWY9IiNhNDBXdHhJbDhkIiBvcGFjaXR5PSIxIiBmaWxsPSIjZjlhZDAwIiBmaWxsLW9wYWNpdHk9IjEiPjwvdXNlPjwvZz48Zz48dXNlIHhsaW5rOmhyZWY9IiNoMkNOOUFFRXBlIiBvcGFjaXR5PSIxIiBmaWxsPSIjZjlhZDAwIiBmaWxsLW9wYWNpdHk9IjEiPjwvdXNlPjwvZz48Zz48dXNlIHhsaW5rOmhyZWY9IiNkcXY1MTMzRzgiIG9wYWNpdHk9IjEiIGZpbGw9IiNmOWFkMDAiIGZpbGwtb3BhY2l0eT0iMSI+PC91c2U+PC9nPjxnPjx1c2UgeGxpbms6aHJlZj0iI2IxTHY3OXlwdm0iIG9wYWNpdHk9IjEiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMSI+PC91c2U+PC9nPjxnPjx1c2UgeGxpbms6aHJlZj0iI2h5MUlaV3dMWCIgb3BhY2l0eT0iMSIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIxIj48L3VzZT48L2c+PGc+PHVzZSB4bGluazpocmVmPSIjYWtRZmp4UWVzIiBvcGFjaXR5PSIxIiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjEiPjwvdXNlPjwvZz48Zz48dXNlIHhsaW5rOmhyZWY9IiNiZFNyd0U1cGsiIG9wYWNpdHk9IjEiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMSI+PC91c2U+PC9nPjwvZz48L3N2Zz4="
+                    icon="https://svgl.app/library/pnpm_dark.svg"
                     url="https://pnpm.io/"
                 />
                 <SkillCard
                     text="Git"
-                    icon="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.svg"
+                    icon="https://svgl.app/library/git.svg"
                     url="https://git-scm.com/"
+                />
+            </SkillContainer>
+            <SkillContainer
+                text="Learning"
+            >
+                <SkillCard
+                    text="PHP"
+                    icon="https://svgl.app/library/php_dark.svg"
+                    url="https://www.php.net/"
+                />
+                <SkillCard
+                    text="Laravel"
+                    icon="https://svgl.app/library/laravel.svg"
+                    url="https://laravel.com/"
+                />
+                <SkillCard
+                    text="Next.js"
+                    icon="https://svgl.app/library/nextjs_icon_dark.svg"
+                    url="https://nextjs.org/"
                 />
             </SkillContainer>
         </section>
